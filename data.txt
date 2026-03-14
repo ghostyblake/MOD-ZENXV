@@ -1,0 +1,26 @@
+{
+  "menu_title": "SYSTEM SELECT",
+  "systems": [
+    {
+      "name": "ZenxVeld V1"
+      "status": "ONLINE",
+      "lib_name": "libVELDV1.so",
+      "download_url": "https://notscared.x10.mx/Eternity/libVELDV1.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    },
+    {
+      "name": "ZenxVeld V2",
+      "status": "ONLINE",
+      "lib_name": "VELDV2.1.so",
+      "download_url": "https://notscared.x10.mx/Eternity/libVELDV2.1.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    },
+    {
+      "name": "ZenxVeld V3",
+      "status": "ONLINE",
+      "lib_name": "libVELDV3.so",
+      "download_url": "https://notscared.x10.mx/Eternity/libVELDV3.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    }
+  ]
+}
